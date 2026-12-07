@@ -31,7 +31,7 @@
       "lang": "en-AU",
       "faqTitle": "FAQ",
       "popupText": "$5,000 + 500 FS",
-      "popupLogo": "/uploads/crownpokies-casino-logo_N-N-N-N-N.webp",
+      "popupLogo": "/uploads/crownpokies-casino-logo1.png",
       "sections": null,
       "slots": [
         {
@@ -94,7 +94,7 @@
       "globalSlotSet": null,
       "globalReviewSet": null,
       "popup_text": "$5,000 + 500 FS",
-      "popup_logo": "/uploads/crownpokies-casino-logo_N-N-N-N-N.webp",
+      "popup_logo": "/uploads/crownpokies-casino-logo1.png",
       "hero_title": "Crown Pokies Casino Australia",
       "hero_subtitle": "CLAIM YOUR CROWN",
       "hero_image": "/uploads/N-rownpokies-N-asino-baner_N-N-N-N-N.webp",
@@ -197,10 +197,10 @@
   "color_main_btn_text": "#0A0F1D",
   "cta_background": "#24A15E",
   "logo": {
-    "url": "/uploads/crownpokies-casino-logo_N-N-N-N-N.webp"
+    "url": "/uploads/crownpokies-casino-logo1.png"
   },
   "popup_logo": {
-    "url": "/uploads/crownpokies-casino-logo_N-N-N-N-N.webp"
+    "url": "/uploads/crownpokies-casino-logo1.png"
   },
   "main_background_img": {
     "url": "/uploads/N-rownpokies-N-asino-baner_N-N-N-N-N.webp"
@@ -382,8 +382,8 @@
     }
   ],
   "url": "crownpokiesaus.com",
-  "_generated_at": "2026-12-07T14:37:15.981Z",
+  "_generated_at": "2026-12-07T14:45:43.096Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-07T14:37:16.668Z",
-  "_deploy_trigger": "47kb3g"
+  "_last_deploy": "2026-12-07T14:45:43.908Z",
+  "_deploy_trigger": "wo2x5o"
 }
